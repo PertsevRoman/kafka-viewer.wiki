@@ -1,6 +1,9 @@
 # Kafka Viewer
 
 ## Usage
+
+Open http://localhost:4200 after installation described in (README.md)
+
 ## AVRO repositories
 ### S3 repository
 ### Local reposotory
