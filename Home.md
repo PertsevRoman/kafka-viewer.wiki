@@ -15,9 +15,9 @@ There are two main UI pages: topic view page and schemes repository page
 ### S3 repository
 ### Local reposotory
 
-### Main workflow
-#### Start timestamp setting
-#### Edit clusters list
-#### View topics
-#### View messages
-#### View messages AVRO schemes
+## Main workflow
+### Start timestamp setting
+### Edit clusters list
+### View topics
+### View messages
+### View messages AVRO schemes
