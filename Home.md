@@ -2,7 +2,7 @@
 
 ## Usage
 
-Open http://localhost:4200 after installation described in [README.md](README.md)
+Open http://localhost:4200 after installation described in [README.md](https://github.com/PertsevRoman/kafka-viewer/blob/develop/README.md)
 
 ## AVRO repositories
 ### S3 repository
